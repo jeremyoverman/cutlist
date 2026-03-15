@@ -1,9 +1,10 @@
 ---
 id: TASK-2
 title: Materials library CRUD with seed data
-status: To Do
+status: In Progress
 assignee: []
 created_date: '2026-03-15 19:36'
+updated_date: '2026-03-15 19:45'
 labels:
   - fullstack
   - crud
